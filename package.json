@@ -1,0 +1,13 @@
+{
+  "name": "note-auto-post",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "note": "node src/cli.mjs",
+    "test": "node --test test/*.test.mjs",
+    "test:browser": "node test/extension.browser.mjs"
+  },
+  "devDependencies": {
+    "markdown-it": "^14.1.0"
+  }
+}
